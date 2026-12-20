@@ -118,7 +118,3 @@ On Linux and Windows use `python` instead of `mjpython`. Developed against MuJoC
 - Keep looking during the descent (true visual servoing) so late disturbances are caught too.
 - Multiple cubes, stacking, or a moving target.
 - Port to a real low-cost arm and measure the sim-to-real gap.
-
-## A note on how this was built
-
-This repository is a reference build produced with AI assistance (Claude).
