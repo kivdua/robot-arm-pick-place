@@ -1,0 +1,44 @@
+{
+  "nominal": {
+    "classical": {
+      "episodes": 100,
+      "success_rate": 1.0,
+      "mean_time_s": 8.899999999999851,
+      "mean_place_err_mm": 1.7161078525049989
+    },
+    "classical_feedback": {
+      "episodes": 100,
+      "success_rate": 1.0,
+      "mean_time_s": 8.899999999999851,
+      "mean_place_err_mm": 1.7161078525049989
+    },
+    "learned": {
+      "episodes": 100,
+      "success_rate": 1.0,
+      "mean_time_s": 6.088999999999914,
+      "mean_place_err_mm": 0.33056213949944724
+    },
+    "perception_mean_err_mm": 0.3393612356196052
+  },
+  "disturbed": {
+    "classical": {
+      "episodes": 100,
+      "success_rate": 0.07,
+      "mean_time_s": 8.899999999999851,
+      "mean_place_err_mm": 15.140548141745017
+    },
+    "classical_feedback": {
+      "episodes": 100,
+      "success_rate": 1.0,
+      "mean_time_s": 9.299999999999843,
+      "mean_place_err_mm": 1.6349891682665652
+    },
+    "learned": {
+      "episodes": 100,
+      "success_rate": 1.0,
+      "mean_time_s": 6.118999999999914,
+      "mean_place_err_mm": 0.3151874274209888
+    },
+    "perception_mean_err_mm": 0.3393612356196052
+  }
+}

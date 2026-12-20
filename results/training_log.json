@@ -1,0 +1,56 @@
+[
+  {
+    "round": 0,
+    "driver": "teacher",
+    "success_rate": 1.0,
+    "dataset_size": 12158
+  },
+  {
+    "round": 1,
+    "driver": "policy",
+    "success_rate": 0.27,
+    "dataset_size": 39268
+  },
+  {
+    "round": 2,
+    "driver": "policy",
+    "success_rate": 0.84,
+    "dataset_size": 55501
+  },
+  {
+    "round": 3,
+    "driver": "policy",
+    "success_rate": 0.98,
+    "dataset_size": 68303
+  },
+  {
+    "round": 4,
+    "driver": "policy",
+    "success_rate": 1.0,
+    "dataset_size": 80559
+  },
+  {
+    "round": 5,
+    "driver": "policy",
+    "success_rate": 1.0,
+    "dataset_size": 92713
+  },
+  {
+    "round": 6,
+    "driver": "policy",
+    "success_rate": 1.0,
+    "dataset_size": 104897
+  },
+  {
+    "round": 7,
+    "driver": "policy",
+    "success_rate": 1.0,
+    "dataset_size": 117103
+  },
+  {
+    "round": 8,
+    "driver": "policy",
+    "success_rate": 1.0,
+    "dataset_size": 129187
+  }
+]

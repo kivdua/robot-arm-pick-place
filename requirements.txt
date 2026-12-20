@@ -1,0 +1,6 @@
+mujoco>=3.1
+numpy>=1.26
+imageio>=2.31
+pillow>=10.0
+matplotlib>=3.8
+pytest>=7.0
